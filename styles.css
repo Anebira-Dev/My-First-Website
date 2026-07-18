@@ -1,0 +1,118 @@
+/* GLOBAL STYLES */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1f2937;
+}
+
+
+
+/* HEADER & NAV */
+#header-box {
+    background-color: #064e3b; /* Dark Green */
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+}
+
+#nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px;
+}
+
+#nav-links a:hover{
+    color: #d97706; /* Turns Gold on hover */
+}
+
+/* SECTIONS */
+.section {
+    padding: 40px 30px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* TABLE STYLING */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #064e3b;
+    color: white;
+}
+
+/* SIMPLE SIDE-BY-SIDE CARDS */
+.project-box {
+    display: inline-block;
+    width: 28%;
+    margin: 2%;
+    background-color: #f3f4f6;
+    border: 2px solid #cbd5e1;
+    padding: 15px;
+    border-radius: 8px; /* Rounded corners */
+    vertical-align: top;
+    text-align: left;
+}
+
+.project-box:hover {
+    border-color: #d97706; /* Turns Gold outline on hover */
+}
+
+/* GALLERY & EVENTS SECTION */
+.gallery-card {
+    display: inline-block;
+    width: 28%;            /* Exactly like the project boxes! */
+    margin: 2%;            /* Leaves spacing on the sides */
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    padding: 10px;
+    vertical-align: top;
+    text-align: center;
+}
+
+.photo-placeholder {
+    background-color: #064e3b; /* Dark Green box where an image goes */
+    color: #ffffff;
+    padding: 40px 10px;       /* Gives it height so it looks like a picture frame */
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.location{
+     display: inline-block;
+    width: 28%;
+    margin: 2%;
+    background-color: #f3f4f6;
+    border: 2px solid #cbd5e1;
+    padding: 15px;
+    border-radius: 8px; /* Rounded corners */
+    vertical-align: top;
+    text-align: left;
+}
+
+/* FOOTER */
+#footer-box {
+    background-color: #1f2937;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
